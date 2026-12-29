@@ -1,0 +1,6 @@
+{
+  "name": "RESET 90",
+  "description": "Pelacak reset dopamin 90 hari berdesain tenang, mode grayscale otomatis, jadwal harian WIB, protokol darurat, arsip buku Stoik, dan refleksi cerdas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
